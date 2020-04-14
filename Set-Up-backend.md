@@ -17,6 +17,6 @@ second way is better but maybe hardest.
 
 8. Execute migrations by command npm run db:migrate OR npx sequelize-cli db:migrate
 
-9. Check if new tables were created from migrations /src/db/migrations
+9. Check if new tables were created from migrations /src/db/migrations by pgadmin.
 
 10. Copy new file from example.env to file with name .env. It will be your config file for local environment. Check whis logic inside /src/services/env/index.ts
