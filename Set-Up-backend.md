@@ -1,6 +1,6 @@
 This document may be helpful for you :+1: https://docs.google.com/document/d/1iJJLjhveTuB3IbZ7GvjXZ6YAV1mWfrw58ZqD8kn737M/edit
 
-1. Clone backend repository https://github.com/wearethefuture-org/open-social-backend.git
+1. Clone backend repository https://github.com/wearethefuture-org/neo-social-backend.git
 
 2. Create new branch "your-name" from "dev" branch. Check out to your branch.
 
